@@ -1,0 +1,23 @@
+EDAMS – Préparation PWA iPhone et Android
+
+CONTENU
+- index.html : application EDAMS existante, préparée pour installation PWA.
+- manifest.webmanifest : identité et paramètres d'installation.
+- service-worker.js : mise en cache hors connexion des fichiers de l'application et des bibliothèques PDF/Excel après chargement en ligne.
+- icon-192.png et icon-512.png : icônes d'installation.
+
+IMPORTANT
+1. Publier TOUS ces fichiers ensemble sur un hébergement HTTPS (par exemple GitHub Pages).
+2. Ouvrir l'adresse publiée une première fois avec Internet activé et attendre le chargement complet.
+3. Tester ensuite le mode avion et rouvrir l'application depuis son icône.
+4. Les données métier sont actuellement conservées dans le stockage local du navigateur (localStorage). Elles restent sur chaque appareil et ne se synchronisent pas automatiquement entre iPhone et Android.
+5. Ne pas effacer les données du navigateur et faire régulièrement un export/sauvegarde.
+6. Les fonctions WhatsApp, SMS, Gmail et liens externes nécessitent Internet. Les exports PDF/Excel nécessitent que leurs bibliothèques aient été mises en cache lors d'une première ouverture en ligne.
+
+INSTALLATION ANDROID
+Chrome > ouvrir l'adresse HTTPS > menu ⋮ > Installer l'application (ou Ajouter à l'écran d'accueil).
+
+INSTALLATION IPHONE
+Safari > ouvrir l'adresse HTTPS > bouton Partager > Sur l'écran d'accueil > Ajouter.
+
+Cette préparation ne publie pas le site à ta place et ne crée pas une synchronisation entre les appareils.
